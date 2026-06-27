@@ -1,0 +1,4 @@
+interface:
+  display_name: "CloakBrowser"
+  short_description: "Stealth browser for bypassing bot detection"
+  default_prompt: "Use CloakBrowser to fetch a protected webpage stealthily"
